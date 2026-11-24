@@ -1,0 +1,167 @@
+[
+ {
+  "carpeta": "alquileres",
+  "nombre": "Plantilla Excel Control de Alquileres RD: cobros, atrasos, recibos y ocupación",
+  "precio": "9",
+  "slug": "control-alquileres-rd",
+  "resumen": "Cobra tus alquileres y controla atrasos en Excel.",
+  "intro": "¿Alquilas apartamentos, casas o locales y llevas los cobros en una libreta? Con esta plantilla anotas lo que te paga cada inquilino y ella te dice quién está al día y quién te debe.",
+  "puntos": [
+   "Registro de hasta 20 unidades: inquilino, cédula, teléfono, alquiler mensual, día de pago, depósito y fechas del contrato",
+   "Pagos de enero a diciembre por unidad, con totales por mes y del año",
+   "Balance pendiente de cada inquilino según los meses de contrato vigentes",
+   "Estado Al día (verde) o Atrasado (rojo) de cada unidad, automático",
+   "Recargo por atraso opcional (%) si tu contrato lo tiene",
+   "Recibo de pago listo para imprimir: eliges la unidad y el mes",
+   "Resumen: cobrado vs. esperado por mes, ocupación y total de atrasos"
+  ],
+  "aviso": "Los montos, fechas y recargos salen de tu contrato de alquiler. Herramienta de control; no es asesoría legal.",
+  "categoria": "negocio",
+  "desde": "2026-11-24",
+  "imagen": "img/alquileres.jpg"
+ },
+ {
+  "carpeta": "cotizaciones",
+  "nombre": "Plantilla Excel Cotizaciones y Cuentas por Cobrar RD (con ITBIS)",
+  "precio": "9",
+  "slug": "cotizaciones-cobros-rd",
+  "resumen": "Cotizaciones con ITBIS y cuentas por cobrar en Excel.",
+  "intro": "¿Haces cotizaciones en Word y anotas en una libreta quién te debe? Con esta plantilla preparas cotizaciones con ITBIS en un minuto y ves cuánto te deben tus clientes y qué facturas ya están vencidas.",
+  "puntos": [
+   "Datos de tu negocio (nombre, RNC, teléfono y dirección) que salen solos en cada cotización",
+   "Lista de hasta 100 clientes con RNC o cédula, teléfono y correo",
+   "Lista de hasta 200 productos o servicios con código, precio y si lleva ITBIS (Sí/No)",
+   "Cotización lista para imprimir o guardar en PDF: eliges el cliente, escribes el código y la cantidad, y la descripción, el precio, el ITBIS 18% y el total salen solos (hasta 20 líneas)",
+   "Fecha de validez automática según los días que tú elijas",
+   "Registro de cobros: monto, lo pagado, balance, días de atraso y estado Pagada, Pendiente o Vencida (en rojo)",
+   "Resumen: facturado y cobrado por mes, total por cobrar y antigüedad de la deuda (aún no vence, 1-30, 31-60, 61-90 y más de 90 días)",
+   "La tasa del ITBIS está en una hoja de parámetros: si cambia, cambias un número"
+  ],
+  "aviso": "Importante: una cotización NO es una factura ni un comprobante fiscal. La Ley 32-23 hace obligatoria la factura electrónica (e-CF), y según la DGII el último plazo (pequeños, micro y no clasificados) venció el 15 de noviembre de 2026. Tus facturas se emiten por los sistemas autorizados por la DGII. Esta plantilla NO los reemplaza: solo lleva tus cotizaciones y lo que te deben. Resultados orientativos; no sustituyen a un contador.",
+  "categoria": "negocio",
+  "desde": "2026-11-24",
+  "imagen": "img/cotizaciones.jpg"
+ },
+ {
+  "carpeta": "fiado",
+  "nombre": "Plantilla Excel Cuaderno de Fiado para Colmado y Negocio RD",
+  "precio": "7",
+  "slug": "cuaderno-fiado-rd",
+  "resumen": "La libreta del fiado de tu colmado, en Excel.",
+  "intro": "¿Todavía llevas el fiado en una libreta que se moja, se pierde o nadie entiende? Con esta plantilla sabes en un segundo quién te debe, cuánto y desde cuándo no te abona.",
+  "puntos": [
+   "Lista de hasta 150 clientes con teléfono, dirección o referencia y límite de crédito (lo máximo que le fías)",
+   "Hoja de movimientos: fecha, cliente (de una lista), Fiado o Abono, monto y nota de qué se llevó, con aviso si falta un dato o el cliente no está registrado",
+   "Lo que debe cada cliente, su último abono y los días que lleva sin abonar, calculados solos",
+   "Avisos en rojo: Atrasado (los días sin abonar los eliges tú, por ejemplo 30) y Pasado del límite",
+   "Resumen: total que te deben, lo que deben los atrasados, lo fiado y abonado este mes y los 15 clientes que más deben, con su teléfono para llamarlos",
+   "Estado de cuenta por cliente: lo eliges de la lista y sale con sus últimos 60 movimientos y el balance, listo para imprimir o mandar en PDF por WhatsApp"
+  ],
+  "aviso": "Herramienta para organizar tus cuentas: no es un sistema de facturación ni un comprobante fiscal, y no cobra por ti.",
+  "categoria": "negocio",
+  "desde": "2026-11-25",
+  "imagen": "img/fiado.jpg"
+ },
+ {
+  "carpeta": "inventario",
+  "nombre": "Plantilla Excel Inventario y Ventas para Colmado y Negocio RD (con ITBIS)",
+  "precio": "9",
+  "slug": "inventario-ventas-rd",
+  "resumen": "Inventario, ventas e ITBIS de tu colmado en Excel.",
+  "intro": "¿No sabes cuánto te queda en el almacén ni cuánto te estás ganando? Anota tus compras y tus ventas, y la plantilla te dice el stock, lo que hay que reponer y tu ganancia de cada mes.",
+  "puntos": [
+   "Lista de hasta 200 productos con código, categoría, costo, precio de venta y si lleva ITBIS (Sí/No)",
+   "Registro de compras (entradas) y de ventas: el nombre y el precio del producto salen solos con el código",
+   "Stock actual automático: inicial + compras − ventas",
+   "Alerta \"Reponer\" en rojo cuando un producto llega a su stock mínimo",
+   "Margen % de cada producto y valor total del inventario al costo",
+   "ITBIS 18% separado del precio: precio con ITBIS, precio sin ITBIS e ITBIS cobrado",
+   "Resumen mensual: ventas, ITBIS, costo de lo vendido, ganancia bruta y margen",
+   "La tasa del ITBIS está en una hoja de parámetros: si cambia, cambias un número"
+  ],
+  "aviso": "Resultados orientativos; no sustituyen a un contador. Verifica con la DGII qué productos llevan ITBIS.",
+  "categoria": "negocio",
+  "desde": "2026-11-24",
+  "imagen": "img/inventario.jpg"
+ },
+ {
+  "carpeta": "prestamos",
+  "nombre": "Plantilla Excel Calculadora de Préstamos RD: cuota, amortización y costo real",
+  "precio": "5",
+  "slug": "calculadora-prestamos-rd",
+  "resumen": "Cuota, amortización y costo real de tu préstamo en Excel.",
+  "intro": "¿Vas a coger un préstamo personal, de vehículo o hipotecario y no sabes cuánto te va a costar de verdad? Escribe el monto, la tasa y el plazo, y mira la cuota, los intereses y el costo real antes de firmar.",
+  "puntos": [
+   "Cuota fija mensual por el método francés (el que usan los bancos para préstamos de cuota fija)",
+   "Tabla de amortización completa de hasta 360 meses (30 años): fecha, interés, capital y saldo de cada mes",
+   "Total de intereses y total pagado, con comisión de apertura, gastos de cierre y seguro mensual opcionales",
+   "Costo anual efectivo aproximado: la tasa que de verdad pagas cuando cuentas comisión, gastos y seguro",
+   "Abono extraordinario: escribe cuánto puedes abonar a capital cada mes y mira cuántos meses e intereses te ahorras",
+   "Compara hasta 3 ofertas de bancos, cooperativas o financieras lado a lado, y la más barata sale en verde"
+  ],
+  "aviso": "Resultados orientativos: cada banco, cooperativa o financiera puede calcular distinto (días exactos, seguros sobre el saldo, impuestos, cargos). Pide siempre por escrito tu tabla de amortización y el costo total. Esta plantilla no es asesoría financiera.",
+  "categoria": "familia",
+  "desde": "2026-11-25",
+  "imagen": "img/prestamos.jpg"
+ },
+ {
+  "carpeta": "presupuesto",
+  "nombre": "Plantilla Excel Presupuesto Familiar RD$: gastos, ahorro y plan para salir de deudas",
+  "precio": "5",
+  "slug": "presupuesto-familiar-rd",
+  "resumen": "Tu presupuesto familiar y tus deudas, claros en Excel.",
+  "intro": "¿Se te va el sueldo y no sabes en qué? Planifica el mes, anota lo que de verdad gastas y mira cuánto ahorras. Hecha con los gastos de una familia dominicana.",
+  "puntos": [
+   "Presupuesto de 12 meses: salario, ingresos extra y remesas",
+   "10 categorías de gastos: vivienda, luz y agua, comida, transporte, colegio, salud, teléfono e internet, tarjetas y préstamos, diversión y otros",
+   "Presupuestado vs. real de cada mes, con la diferencia en verde o rojo",
+   "Ahorro y % de ahorro de cada mes y del año",
+   "Gráfica de ingresos vs. gastos por mes",
+   "Hoja de deudas: en cuántos meses sales de cada una y cuánto pagarás de intereses",
+   "Orden \"bola de nieve\": te dice qué deuda pagar primero"
+  ],
+  "aviso": "Herramienta orientativa; no es asesoría financiera.",
+  "categoria": "familia",
+  "desde": "2026-11-24",
+  "imagen": "img/presupuesto.jpg"
+ },
+ {
+  "carpeta": "san",
+  "nombre": "Plantilla Excel para Organizar un San: turnos, pagos y atrasos",
+  "precio": "5",
+  "slug": "organizador-san-rd",
+  "resumen": "Organiza tu san en Excel: turnos, pagos y atrasos.",
+  "intro": "¿Organizas un san y llevas los pagos en un papelito o en el WhatsApp? Con esta plantilla sabes en todo momento quién pagó, quién está atrasado, a quién le toca y cuánto falta para entregar el san.",
+  "puntos": [
+   "Configuración sencilla: nombre del san, cuota en RD$, frecuencia (semanal, quincenal o mensual), fecha de inicio y número de participantes (hasta 30)",
+   "Lista de participantes por turno con teléfono y la fecha en que le toca recibir, calculada sola",
+   "Cuadro de pagos: participantes por períodos, con lo recaudado, lo esperado y lo que falta en cada período",
+   "Los pagos que faltan se marcan en rojo, y cada participante sale Al día o Atrasado",
+   "Calendario de turnos: fecha, quién recibe, cuánto recibe, lo recaudado hasta ahora y lo que falta",
+   "Resumen: total recaudado, total pendiente y lista de atrasados con su teléfono para llamarlos"
+  ],
+  "aviso": "Herramienta para organizar: no guarda ni mueve dinero. El organizador del san es el responsable del dinero y de entregarlo a quien le toca.",
+  "categoria": "familia",
+  "desde": "2026-11-25",
+  "imagen": "img/san.jpg"
+ },
+ {
+  "carpeta": "nomina",
+  "nombre": "Plantilla Excel Nómina RD 2026: AFP, SFS, ISR, regalía pascual y prestaciones",
+  "precio": "9",
+  "slug": "nomina-rd-2026",
+  "resumen": "La nómina de tu negocio en Excel, con las tasas 2026.",
+  "intro": "¿Haces la nómina a mano? Esta plantilla calcula sola los descuentos y beneficios de ley de hasta 30 empleados. Solo escribes el salario.",
+  "puntos": [
+   "AFP y SFS de cada empleado",
+   "ISR con la escala 2026 de la DGII",
+   "Salario neto de cada empleado",
+   "Regalía pascual y prestaciones laborales",
+   "Volante de pago por empleado"
+  ],
+  "aviso": "Resultados orientativos; no sustituyen a un contador. Confirma las tasas vigentes en tss.gob.do y dgii.gov.do.",
+  "categoria": "negocio",
+  "desde": "2026-11-24",
+  "imagen": ""
+ }
+]
