@@ -163,5 +163,27 @@
   "categoria": "negocio",
   "desde": "2026-11-24",
   "imagen": ""
+ },
+ {
+  "carpeta": "condominio",
+  "nombre": "Plantilla Excel Cuotas de Mantenimiento de Condominio RD: pagos, atrasos, gastos y caja",
+  "precio": "9",
+  "slug": "cuotas-condominio-rd",
+  "resumen": "Controla las cuotas de mantenimiento de tu condominio en Excel.",
+  "intro": "¿Administras un condominio o residencial y llevas las cuotas de mantenimiento en una libreta o en el chat del edificio? Con esta plantilla sabes en un segundo quién pagó, quién está atrasado, en qué se gastó el dinero y cuánto hay en caja.",
+  "puntos": [
+   "Hasta 100 apartamentos o casas con propietario o inquilino, teléfono, deuda anterior y cuota especial si alguno paga distinto",
+   "Cuota mensual general, primer mes de cobro y día límite de pago: las cuotas vencidas se calculan solas",
+   "Hoja de pagos: fecha, apartamento (de una lista), monto, forma de pago y nota, con aviso si falta un dato",
+   "Balance de cada apartamento, último pago y cuotas pendientes, con aviso en rojo de Atrasado (o Saldo a favor si paga por adelantado)",
+   "Hoja de gastos por categoría: agua, luz de áreas comunes, limpieza, seguridad, reparaciones y más",
+   "Pagos por mes: lo que pagó cada apartamento en cada mes del año, en verde si pagó la cuota completa",
+   "Resumen para la asamblea: dinero en caja, cobrado y gastado en el mes y en el año, gastos por categoría y los 20 apartamentos más atrasados con su teléfono",
+   "Estado de cuenta por apartamento listo para imprimir o mandar en PDF por WhatsApp"
+  ],
+  "aviso": "Herramienta para organizar las cuentas del condominio. No es un comprobante fiscal; para facturar con valor fiscal usa un sistema autorizado por la DGII. Las cuotas y reglas salen del reglamento del condominio; no es asesoría legal.",
+  "categoria": "negocio",
+  "desde": "2026-11-26",
+  "imagen": "img/condominio.jpg"
  }
 ]
